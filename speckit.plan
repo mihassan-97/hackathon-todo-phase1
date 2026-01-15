@@ -1,0 +1,9 @@
+# Phase-1 Plan
+
+Files:
+- main.py (CLI)
+- models.py (Task model)
+- storage.py (in-memory list)
+
+Flow:
+Menu → Input → Action → Output
